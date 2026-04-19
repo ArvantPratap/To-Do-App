@@ -1,0 +1,14 @@
+1. Create package.json through npm init if not available
+2. Now install mongodb, ejs , nodemon and express through npm i __________
+3. Now run the project - nodemon index.js / node index.js
+4. Open http://localhost:3200/
+
+
+
+
+
+Database is connected through Mongodb compass - node-project/todo
+(node-project- Database)(todo-collection)
+If not - create a database then collection with the same name
+
+
